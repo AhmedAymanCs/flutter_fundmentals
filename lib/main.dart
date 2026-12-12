@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_assignment1/assignments/assignment1/movie_screen/movie_screen.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/routes/app_router.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/routes/routes.dart';
+import 'package:flutter_assignment1/assignments/assignment2/core/theme/app_theme.dart';
 import 'package:flutter_assignment1/tasks/dashboard_screen.dart';
 import 'package:flutter_assignment1/tasks/home_screen.dart';
 import 'package:flutter_assignment1/tasks/profile_screen.dart';
@@ -14,7 +15,6 @@ void main() {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
     return ScreenUtilInit(
@@ -22,6 +22,8 @@ class MyApp extends StatelessWidget {
       minTextAdapt: true,
       splitScreenMode: true,
       child: MaterialApp(
+        theme: AppTheme.lightThemeData,
+        themeMode: ThemeMode.light,
         debugShowCheckedModeBanner: false,
         onGenerateRoute: AppRouter.onGenerateRoute,
         initialRoute: Routes.splash,
