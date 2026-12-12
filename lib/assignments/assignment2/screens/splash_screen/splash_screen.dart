@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/constants/assignment2_paths.dart';
+import 'package:flutter_assignment1/assignments/assignment2/core/constants/font_manager.dart';
+import 'package:flutter_assignment1/assignments/assignment2/core/constants/size.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/managers/color_manager.dart';
+import 'package:flutter_assignment1/assignments/assignment2/screens/splash_screen/controller.dart';
 
 class SplashScreen extends StatelessWidget {
   const SplashScreen({super.key});
@@ -12,12 +15,26 @@ class SplashScreen extends StatelessWidget {
         mainAxisAlignment: .center,
         children: [
           Center(child: Image.asset(Assignment2Paths.logo)),
-          ElevatedButton(
-            style: ElevatedButton.styleFrom(
-              backgroundColor: ColorsManager.primary,
+          SizedBox(height: PixelSize.s170h),
+          Container(
+            width: double.infinity,
+            margin: EdgeInsets.all(PixelSize.s17w),
+            child: ElevatedButton(
+              style: ElevatedButton.styleFrom(
+                backgroundColor: ColorsManager.primary,
+              ),
+              onPressed: () {
+                SplashController.navToHome(context);
+              },
+              child: Text(
+                'Start',
+                style: TextStyle(
+                  color: ColorsManager.white,
+                  fontWeight: FontWeightManager.bold,
+                  fontSize: FontSize.s20,
+                ),
+              ),
             ),
-            onPressed: () {},
-            child: Text('Start', style: TextStyle(color: ColorsManager.white)),
           ),
         ],
       ),
