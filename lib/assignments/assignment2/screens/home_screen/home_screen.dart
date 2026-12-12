@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/constants/size.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/managers/strings_manager.dart';
+import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/shared_widgets/service_section.dart';
 import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/shared_widgets/title_section.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -32,8 +33,11 @@ class HomeScreen extends StatelessWidget {
     return Scaffold(
       body: SafeArea(
         child: Padding(
-          padding: EdgeInsets.all(PixelSize.s35h),
-          child: Column(children: [TitleSection()]),
+          padding: EdgeInsets.all(PixelSize.s20w),
+          child: Column(
+            crossAxisAlignment: .start,
+            children: [TitleSection(), ServiceSection()],
+          ),
         ),
       ),
       bottomNavigationBar: BottomNavigationBar(items: bottomNavBarItems),

@@ -9,43 +9,46 @@ class TitleSection extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      crossAxisAlignment: .start,
-      children: [
-        Text(
-          StringsManager.deliveringTo,
-          style: TextStyle(
-            fontSize: FontSize.s16,
-            fontWeight: FontWeightManager.semiBold,
-          ),
-        ),
-        Row(
-          children: [
-            Column(
-              crossAxisAlignment: .start,
-              children: [
-                Text(
-                  StringsManager.address,
-                  style: TextStyle(
-                    fontWeight: FontWeightManager.bold,
-                    fontSize: FontSize.s20,
-                  ),
-                ),
-                SizedBox(height: PixelSize.s7h),
-                Text(
-                  StringsManager.hiName,
-                  style: TextStyle(
-                    fontWeight: FontWeightManager.bold,
-                    fontSize: FontSize.s28,
-                  ),
-                ),
-              ],
+    return Padding(
+      padding: EdgeInsets.all(PixelSize.s17w),
+      child: Column(
+        crossAxisAlignment: .start,
+        children: [
+          Text(
+            StringsManager.deliveringTo,
+            style: TextStyle(
+              fontSize: FontSize.s16,
+              fontWeight: FontWeightManager.semiBold,
             ),
-            Spacer(),
-            Image.asset(Assignment2Paths.profile),
-          ],
-        ),
-      ],
+          ),
+          Row(
+            children: [
+              Column(
+                crossAxisAlignment: .start,
+                children: [
+                  Text(
+                    StringsManager.address,
+                    style: TextStyle(
+                      fontWeight: FontWeightManager.bold,
+                      fontSize: FontSize.s20,
+                    ),
+                  ),
+                  SizedBox(height: PixelSize.s7h),
+                  Text(
+                    StringsManager.hiName,
+                    style: TextStyle(
+                      fontWeight: FontWeightManager.bold,
+                      fontSize: FontSize.s28,
+                    ),
+                  ),
+                ],
+              ),
+              Spacer(),
+              Image.asset(Assignment2Paths.profile),
+            ],
+          ),
+        ],
+      ),
     );
   }
 }
