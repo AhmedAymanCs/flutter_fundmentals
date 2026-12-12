@@ -1,1 +1,7 @@
-class ColorsManager {}
+import 'package:flutter/animation.dart';
+
+class ColorsManager {
+  static const Color primary = Color(0xFF8900FE);
+  static const Color white = Color(0xFFFFFFFF);
+  static const Color black = Color(0xFF000000);
+}
