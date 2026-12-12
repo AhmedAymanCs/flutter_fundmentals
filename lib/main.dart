@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_assignment1/assignments/assignment1/movie_screen/movie_screen.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/routes/app_router.dart';
+import 'package:flutter_assignment1/assignments/assignment2/core/routes/routes.dart';
 import 'package:flutter_assignment1/tasks/dashboard_screen.dart';
 import 'package:flutter_assignment1/tasks/home_screen.dart';
 import 'package:flutter_assignment1/tasks/profile_screen.dart';
@@ -21,9 +22,9 @@ class MyApp extends StatelessWidget {
       minTextAdapt: true,
       splitScreenMode: true,
       child: MaterialApp(
-        home: MovieScreen(),
         debugShowCheckedModeBanner: false,
         onGenerateRoute: AppRouter.onGenerateRoute,
+        initialRoute: Routes.splash,
       ),
     );
   }
