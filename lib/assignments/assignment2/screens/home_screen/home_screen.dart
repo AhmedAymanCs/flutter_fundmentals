@@ -3,8 +3,10 @@ import 'package:flutter_assignment1/assignments/assignment2/core/constants/assig
 import 'package:flutter_assignment1/assignments/assignment2/core/constants/size.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/managers/strings_manager.dart';
 import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/models/service_card_model.dart';
+import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/models/shortcut_card_model.dart';
 import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/shared_widgets/get_code.dart';
 import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/shared_widgets/service_section.dart';
+import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/shared_widgets/shortcuts.dart';
 import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/shared_widgets/title_section.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -48,6 +50,13 @@ class HomeScreen extends StatelessWidget {
       imgPath: Assignment2Paths.groceries,
     ),
   ];
+
+  final List<ShortcutCardModel> shortcutData = [
+    ShortcutCardModel(imgPath: Assignment2Paths.logo, title: 'Past orders'),
+    ShortcutCardModel(imgPath: Assignment2Paths.logo, title: 'Past orders'),
+    ShortcutCardModel(imgPath: Assignment2Paths.logo, title: 'Past orders'),
+    ShortcutCardModel(imgPath: Assignment2Paths.logo, title: 'Past orders'),
+  ];
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -60,6 +69,8 @@ class HomeScreen extends StatelessWidget {
               TitleSection(),
               ServiceSection(serviceCardData: serviceProductsData),
               GetCodeSection(),
+              SizedBox(height: PixelSize.s14h),
+              ShortcutsSection(shortcutCardData: shortcutData),
             ],
           ),
         ),
