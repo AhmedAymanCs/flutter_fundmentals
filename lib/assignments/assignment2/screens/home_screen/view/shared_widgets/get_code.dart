@@ -26,6 +26,7 @@ class GetCodeSection extends StatelessWidget {
           Image.asset(Assignment2Paths.code),
           Column(
             crossAxisAlignment: .start,
+            mainAxisAlignment: .center,
             children: [
               Text(
                 'Got a code !',
