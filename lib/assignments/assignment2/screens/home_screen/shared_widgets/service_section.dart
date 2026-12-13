@@ -12,7 +12,7 @@ class ServiceSection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SizedBox(
-      height: PixelSize.s350h,
+      height: PixelSize.s170h,
       child: Column(
         crossAxisAlignment: .start,
         children: [

@@ -5,4 +5,5 @@ class ColorsManager {
   static const Color white = Color(0xFFFFFFFF);
   static const Color black = Color(0xFF000000);
   static const Color lightGray = Color(0xFFF5F5F5);
+  static const Color shadow = Color(0x1A000000);
 }

@@ -9,6 +9,7 @@ class PixelSize {
   static double s10h = 10.h;
   static double s50h = 50.h;
   static double s70h = 70.h;
+  static double s80h = 80.h;
   static double s70w = 70.w;
   static double s60w = 60.w;
   static double s105w = 105.w;

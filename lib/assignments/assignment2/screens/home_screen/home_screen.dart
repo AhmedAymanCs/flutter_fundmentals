@@ -3,6 +3,7 @@ import 'package:flutter_assignment1/assignments/assignment2/core/constants/assig
 import 'package:flutter_assignment1/assignments/assignment2/core/constants/size.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/managers/strings_manager.dart';
 import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/models/service_card.dart';
+import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/shared_widgets/get_code.dart';
 import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/shared_widgets/service_section.dart';
 import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/shared_widgets/title_section.dart';
 
@@ -58,6 +59,7 @@ class HomeScreen extends StatelessWidget {
             children: [
               TitleSection(),
               ServiceSection(serviceCardData: serviceProductsData),
+              GetCodeSection(),
             ],
           ),
         ),

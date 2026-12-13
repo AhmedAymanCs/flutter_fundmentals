@@ -4,4 +4,5 @@ class Assignment2Paths {
   static const String burger = 'assets/images/burger.png';
   static const String health = 'assets/images/health.png';
   static const String groceries = 'assets/images/groceries.png';
+  static const String code = 'assets/images/code.png';
 }
