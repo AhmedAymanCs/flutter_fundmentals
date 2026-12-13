@@ -6,5 +6,6 @@ class Assignment2Paths {
   static const String groceries = 'assets/images/groceries.png';
   static const String code = 'assets/images/code.png';
   static const String shortcutIcon1 = 'assets/images/sh1.png';
-  static const String cover = 'assets/images/cover.png';
+  static const String shortcutIcon2 = 'assets/images/money.png';
+  static const String adCover = 'assets/images/adCover.png';
 }

@@ -12,4 +12,5 @@ class StringsManager {
   static const String gotACode = 'Got a code !';
   static const String gotAcodeDis = 'Add your code and save on your order';
   static const String shortcuts = 'Shortcuts:';
+  static const String popular = 'Popular restaurants nearby';
 }
