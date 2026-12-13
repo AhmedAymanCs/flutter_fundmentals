@@ -3,7 +3,7 @@ import 'package:flutter_assignment1/assignments/assignment2/core/constants/font_
 import 'package:flutter_assignment1/assignments/assignment2/core/constants/size.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/managers/color_manager.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/managers/strings_manager.dart';
-import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/models/service_card.dart';
+import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/models/service_card_model.dart';
 
 class ServiceSection extends StatelessWidget {
   final List<ServiceCardModel> serviceCardData;
