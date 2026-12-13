@@ -19,6 +19,7 @@ class ServiceSection extends StatelessWidget {
             fontSize: FontSize.s20,
           ),
         ),
+        CardForService(),
       ],
     );
   }
