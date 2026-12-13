@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/routes/routes.dart';
-import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/home_screen.dart';
+import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/view/home_screen.dart';
 import 'package:flutter_assignment1/assignments/assignment2/screens/splash_screen/splash_screen.dart';
 
 class AppRouter {

@@ -4,7 +4,7 @@ import 'package:flutter_assignment1/assignments/assignment2/core/constants/font_
 import 'package:flutter_assignment1/assignments/assignment2/core/constants/size.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/managers/color_manager.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/managers/strings_manager.dart';
-import 'package:flutter_assignment1/assignments/assignment2/screens/splash_screen/controller.dart';
+import 'package:flutter_assignment1/assignments/assignment2/screens/splash_screen/splash_controller.dart';
 
 class SplashScreen extends StatelessWidget {
   const SplashScreen({super.key});
