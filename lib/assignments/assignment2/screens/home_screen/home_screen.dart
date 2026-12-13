@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_assignment1/assignments/assignment2/core/constants/assignment2_paths.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/constants/size.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/managers/strings_manager.dart';
+import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/models/service_card.dart';
 import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/shared_widgets/service_section.dart';
 import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/shared_widgets/title_section.dart';
 
@@ -28,6 +30,23 @@ class HomeScreen extends StatelessWidget {
       label: StringsManager.profile,
     ),
   ];
+  final List<ServiceCardModel> serviceProductsData = [
+    ServiceCardModel(
+      highLightText: 'Up to 50%',
+      mainText: 'Food',
+      imgPath: Assignment2Paths.burger,
+    ),
+    ServiceCardModel(
+      highLightText: '20mins',
+      mainText: 'Health & wellness',
+      imgPath: Assignment2Paths.health,
+    ),
+    ServiceCardModel(
+      highLightText: '15 mins',
+      mainText: 'Groceries',
+      imgPath: Assignment2Paths.groceries,
+    ),
+  ];
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -36,7 +55,10 @@ class HomeScreen extends StatelessWidget {
           padding: EdgeInsets.all(PixelSize.s20w),
           child: Column(
             crossAxisAlignment: .start,
-            children: [TitleSection(), ServiceSection()],
+            children: [
+              TitleSection(),
+              ServiceSection(serviceCardData: serviceProductsData),
+            ],
           ),
         ),
       ),

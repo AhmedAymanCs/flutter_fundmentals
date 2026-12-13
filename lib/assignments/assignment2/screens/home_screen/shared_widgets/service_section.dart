@@ -3,42 +3,98 @@ import 'package:flutter_assignment1/assignments/assignment2/core/constants/font_
 import 'package:flutter_assignment1/assignments/assignment2/core/constants/size.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/managers/color_manager.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/managers/strings_manager.dart';
+import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/models/service_card.dart';
 
 class ServiceSection extends StatelessWidget {
-  const ServiceSection({super.key});
+  final List<ServiceCardModel> serviceCardData;
+  const ServiceSection({super.key, required this.serviceCardData});
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      crossAxisAlignment: .start,
-      children: [
-        Text(
-          StringsManager.service,
-          style: TextStyle(
-            fontWeight: FontWeightManager.bold,
-            fontSize: FontSize.s20,
+    return SizedBox(
+      height: PixelSize.s350h,
+      child: Column(
+        crossAxisAlignment: .start,
+        children: [
+          Text(
+            StringsManager.service,
+            style: TextStyle(
+              fontWeight: FontWeightManager.bold,
+              fontSize: FontSize.s20,
+            ),
           ),
-        ),
-        CardForService(),
-      ],
+          Expanded(
+            child: ListView.separated(
+              scrollDirection: Axis.horizontal,
+              itemCount: serviceCardData.length,
+              separatorBuilder: (context, index) =>
+                  SizedBox(width: PixelSize.s10h),
+              itemBuilder: (context, index) =>
+                  CardForService(data: serviceCardData[index]),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
 
 class CardForService extends StatelessWidget {
-  const CardForService({super.key});
+  final ServiceCardModel data;
+  const CardForService({super.key, required this.data});
 
   @override
   Widget build(BuildContext context) {
     return Column(
       children: [
         Container(
-          height: PixelSize.s70h,
+          padding: EdgeInsets.symmetric(
+            horizontal: PixelSize.s25w,
+            vertical: PixelSize.s10h,
+          ),
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(10),
             color: ColorsManager.lightGray,
           ),
-          child: Column(),
+          child: Column(
+            children: [
+              Image.asset(
+                data.imgPath,
+                height: PixelSize.s50h,
+                fit: BoxFit.contain,
+                errorBuilder: (context, error, stackTrace) =>
+                    Icon(Icons.broken_image),
+              ),
+            ],
+          ),
+        ),
+        Container(
+          padding: EdgeInsets.symmetric(horizontal: PixelSize.s5w),
+          decoration: BoxDecoration(
+            color: ColorsManager.primary,
+            borderRadius: BorderRadius.circular(PixelSize.s10h),
+          ),
+          child: Text(
+            data.highLightText,
+            style: TextStyle(
+              color: ColorsManager.white,
+              fontSize: FontSize.s16,
+              fontWeight: FontWeightManager.regular,
+            ),
+          ),
+        ),
+        SizedBox(
+          width: PixelSize.s70w,
+          child: Center(
+            child: Text(
+              data.mainText,
+              style: TextStyle(
+                color: ColorsManager.black,
+                fontSize: FontSize.s14,
+                fontWeight: FontWeightManager.regular,
+              ),
+            ),
+          ),
         ),
       ],
     );
