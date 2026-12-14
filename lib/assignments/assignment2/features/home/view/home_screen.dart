@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/constants/size.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/managers/strings_manager.dart';
-import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/controller/home_controller.dart';
-import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/models/home_data_model.dart';
-import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/view/shared_widgets/ads_section.dart';
-import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/view/shared_widgets/get_code.dart';
-import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/view/shared_widgets/popular_section.dart';
-import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/view/shared_widgets/service_section.dart';
-import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/view/shared_widgets/shortcuts.dart';
-import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/view/shared_widgets/title_section.dart';
+import 'package:flutter_assignment1/assignments/assignment2/features/home/controller/home_controller.dart';
+import 'package:flutter_assignment1/assignments/assignment2/features/home/models/home_data_model.dart';
+import 'package:flutter_assignment1/assignments/assignment2/features/home/view/shared_widgets/ads_section.dart';
+import 'package:flutter_assignment1/assignments/assignment2/features/home/view/shared_widgets/get_code.dart';
+import 'package:flutter_assignment1/assignments/assignment2/features/home/view/shared_widgets/popular_section.dart';
+import 'package:flutter_assignment1/assignments/assignment2/features/home/view/shared_widgets/service_section.dart';
+import 'package:flutter_assignment1/assignments/assignment2/features/home/view/shared_widgets/shortcuts.dart';
+import 'package:flutter_assignment1/assignments/assignment2/features/home/view/shared_widgets/title_section.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});

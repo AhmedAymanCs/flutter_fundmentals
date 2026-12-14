@@ -4,7 +4,7 @@ import 'package:flutter_assignment1/assignments/assignment2/core/constants/size.
 import 'package:flutter_assignment1/assignments/assignment2/core/managers/color_manager.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/managers/strings_manager.dart';
 import 'package:flutter_assignment1/assignments/assignment2/core/widgets/title_text_widget.dart';
-import 'package:flutter_assignment1/assignments/assignment2/screens/home_screen/models/resturant_model.dart';
+import 'package:flutter_assignment1/assignments/assignment2/features/home/models/resturant_model.dart';
 
 class PopularSection extends StatelessWidget {
   final List<RestaurantCardModel> restaurantData;
